@@ -1,0 +1,1 @@
+{"id":"c_bode_rolloff","premises":["n_bode_corner"],"conclusion":"n_bode_slope","createdAt":"2026-12-20T15:41:30.000Z","provenance":[{"chatId":"chat_bode_teach","messageId":"msg_2"}]}

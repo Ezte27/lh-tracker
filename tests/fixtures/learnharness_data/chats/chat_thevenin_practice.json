@@ -1,0 +1,16 @@
+{
+  "id": "chat_thevenin_practice",
+  "title": "Thevenin Equivalent Practice",
+  "kind": "practice",
+  "createdAt": "2026-12-21T18:10:00.000Z",
+  "updatedAt": "2026-12-21T18:41:00.000Z",
+  "course": "Circuits II",
+  "messages": [
+    {
+      "id": "msg_p1",
+      "role": "user",
+      "content": "Ready to practice Thevenin equivalents.",
+      "timestamp": 1797876600000
+    }
+  ]
+}

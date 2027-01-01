@@ -1,0 +1,27 @@
+{
+  "id": "chat_bode_teach",
+  "title": "Circuits II - Bode Plots",
+  "kind": "teach",
+  "version": 2,
+  "createdAt": "2026-12-20T15:00:00.000Z",
+  "updatedAt": "2026-12-20T15:42:11.000Z",
+  "messages": [
+    {
+      "id": "msg_1",
+      "role": "user",
+      "content": "Teach me Bode magnitude plots for a first-order RC low-pass.",
+      "timestamp": 1797778800000
+    },
+    {
+      "id": "msg_2",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "The corner frequency is 1/RC. Below it the magnitude is flat; above it the slope is -20 dB/decade."
+        }
+      ],
+      "timestamp": 1797778860000
+    }
+  ]
+}
