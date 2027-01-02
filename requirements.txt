@@ -1,0 +1,2 @@
+# Runtime dependency. py-fsrs v6 is the official FSRS scheduler.
+fsrs==6.3.5
